@@ -1,0 +1,12 @@
+* {
+    font-family: 'Times New Roman', Times, serif;
+    box-sizing: border-box
+}
+
+p.title {
+    font-weight: bold;
+}
+
+h1 {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
