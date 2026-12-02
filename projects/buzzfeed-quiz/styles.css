@@ -5,8 +5,111 @@
 
 p.title {
     font-weight: bold;
+    text-align: center;
+    font-size: large;
 }
 
 h1 {
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+    font-size: xx-large
+}
+
+#activities {
+    display: grid;
+    box-sizing: border-box;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+}
+
+input {
+    height: 10px;
+    align-self: center;
+    justify-self: end;
+
+}
+
+label {
+    align-self: center;
+    justify-self: start;
+    font-weight: bold;
+}
+
+#swim {
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+    
+}
+
+#hike {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+    
+}
+
+#wing {
+    grid-column: 1 / 2;
+    grid-row: 3 / 4;
+    
+}
+
+#hanging {
+    grid-column: 1 / 2;
+    grid-row: 4 / 5;
+    
+}
+
+#s {
+    grid-column: 2 / 3;
+    grid-row: 1 / 2;
+    align-self: center;
+    justify-self: center;
+    width: 227.5px;
+    height: 100px;
+    object-fit: cover;
+    object-position: center;
+    border: black 3px solid;
+    margin-bottom: 3px;
+}
+    
+
+#h {
+    grid-column: 2 / 3;
+    grid-row: 2 / 3;
+    align-self: center;
+    justify-self: center;
+    width: 227.5px;
+    height: 100px;
+    object-fit: cover;
+    object-position: bottom;
+    border: black 3px solid;
+ 
+}
+
+
+
+#w {
+    grid-column: 2 / 3;
+    grid-row: 3 / 4;
+    align-self: center;
+    justify-self: center;
+    width: 227.5px;
+    height: 100px;
+    object-fit: cover;
+    object-position: center;
+    border: black 3px solid;
+
+}
+
+#ha {
+    grid-column: 2 / 3;
+    grid-row: 4 / 5;
+    align-self: center;
+    justify-self: center;
+    width: 227.5px;
+    height: 100px;
+    object-fit: cover;
+    object-position: center;
+    border: black 3px solid;
+
 }
