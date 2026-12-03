@@ -1,3 +1,9 @@
+const ploverm = new Audio("plover.mp3");
+const falconm = new Audio("eagle.mp3");
+const pigeonm = new Audio("pigeon.mp3");
+const owlm = new Audio("owl.mp3");
+const ravenm = new Audio("raven.mp3");
+
 function getResults() {
 
 	const header = document.getElementById("header")
@@ -140,6 +146,19 @@ function getResults() {
 		header.textContent = "You are a Piping Plover!"
 		paragraph.textContent = "You most enjoy being in and around the water, or doing water related activities!"
 		image.src = "https://media.audubon.org/nas_birdapi_hero/web_piping-plover_apa_2016-a1_1123_1_piping-plover_lorraine_minns_kk.jpg"
+		ploverm.play()
+        falconm.pause()
+		owlm.pause()
+		pigeonm.pause()
+		ravenm.pause()
+        falconm.currentTime = 0;
+		owlm.currentTime = 0;
+		pigeonm.currentTime = 0;
+		ravenm.currentTime = 0;
+		document.body.style.backgroundColor = "#0096FF"
+		document.getElementById("header").style.color = "lightblue"
+		document.getElementById("paragraph").style.color = "lightblue"
+
 		
 	}
 
@@ -148,6 +167,19 @@ function getResults() {
 		header.textContent = "You are a Barn Owl!"
 		paragraph.textContent = "You most enjoy being in and around the forest, or doing outdoors-related activities!"
 		image.src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRdWi3_ixLdJ-KJJ2gUKDdftoQD80VecH0wjeGLJgn-r7F1OLosea9iTM&s=10"
+		owlm.play()
+        falconm.pause()
+		falconm.pause()
+		pigeonm.pause()
+		ravenm.pause()
+        falconm.currentTime = 0;
+		ploverm.currentTime = 0;
+		pigeonm.currentTime = 0;
+		ravenm.currentTime = 0;
+		document.body.style.backgroundColor = "lightgreen"
+		document.getElementById("header").style.color = "darkgreen"
+		document.getElementById("paragraph").style.color = "darkgreen"
+
 	}
 	
 	else if (falcon > plover && falcon > pigeon && falcon > owl) {
@@ -155,6 +187,18 @@ function getResults() {
 		header.textContent = "You are a Peregrine Falcon!"
 		paragraph.textContent = "Moving stealthily and improving yourself are common goals! You like your speed, too."
 		image.src = "https://upload.wikimedia.org/wikipedia/commons/9/9c/Falco_peregrinus_m_Humber_Bay_Park_Toronto.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
+		falconm.play()
+        ploverm.pause()
+		owlm.pause()
+		pigeonm.pause()
+		ravenm.pause()
+        ploverm.currentTime = 0;
+		owlm.currentTime = 0;
+		pigeonm.currentTime = 0;
+		ravenm.currentTime = 0;
+		document.body.style.backgroundColor = "lightblue"
+		document.getElementById("header").style.color = "darkblue"
+		document.getElementById("paragraph").style.color = "darkblue"
 	}
 
 	else if (pigeon > plover && pigeon > falcon && pigeon > owl) {
@@ -162,6 +206,18 @@ function getResults() {
 		header.textContent = "You are a Pigeon!"
 		paragraph.textContent = "This isn't something to be ashamed of! You appreciate company and being in public."
 		image.src = "https://travisaudubon.org/home/wp-content/uploads/2024/09/Rock-pigeon.png"
+		pigeonm.play()
+        falconm.pause()
+		owlm.pause()
+		ploverm.pause()
+		ravenm.pause()
+        falconm.currentTime = 0;
+		owlm.currentTime = 0;
+		ploverm.currentTime = 0;
+		ravenm.currentTime = 0;
+		document.body.style.backgroundColor = "purple"
+		document.getElementById("header").style.color = "pink"
+		document.getElementById("paragraph").style.color = "pink"
 
 	}
 
@@ -170,6 +226,19 @@ function getResults() {
 		header.textContent = "You are a Raven!"
 		paragraph.textContent = "You couldn't decide on one ability, so you chose all of them! Master of none, you enjoy a little of everything."
 		image.src = "https://base-prod.rspb-prod.magnolia-platform.com/.imaging/focalpoint/landscape16to9/_WIDTH_x_HEIGHT_/dam/jcr:e1c27e59-faa7-4417-95a2-d4eed62608d5/628026569-Species-Raven-on-ground_1.jpg"
+		ravenm.play()
+        falconm.pause()
+		owlm.pause()
+		pigeonm.pause()
+		ploverm.pause()
+        falconm.currentTime = 0;
+		owlm.currentTime = 0;
+		pigeonm.currentTime = 0;
+		ploverm.currentTime = 0;
+		document.body.style.backgroundColor = "darkgrey"
+		document.getElementById("header").style.color = "black"
+		document.getElementById("paragraph").style.color = "black"
+
 	}
 
 
