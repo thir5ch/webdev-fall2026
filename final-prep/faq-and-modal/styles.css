@@ -122,4 +122,27 @@ dialog::backdrop {
 
 /* TODO 11: Style the JavaScript accordion.
    Follow Step 4.2 in the lab. */
+.faq-item {
+    background: white;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
 
+.faq-question {
+    width: 100%;
+    padding: 16px 20px;
+    font-weight: 600;
+    text-align: left;
+    background: none;
+    border: none;
+}
+
+.faq-answer {
+    display: none;
+    padding: 0 20px 16px;
+}
+
+.faq-item.open .faq-answer {
+    display: block;
+}

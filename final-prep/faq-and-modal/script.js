@@ -34,3 +34,15 @@ function stopVideo() {
 //          close all the others.
 //          Follow Step 4.3 in the guide.
 
+function toggleFaq(button) {
+    const item = button.parentElement;
+    const wasOpen = item.classList.contains('open');
+    const faqItems = document.getElementsByClassName('faq-item');
+    for (let i = 0; i < faqItems.length; i++) {
+        faqItems[i].classList.remove('open');
+    }
+    if (!wasOpen) {
+        item.classList.add('open');
+    }
+}
+
